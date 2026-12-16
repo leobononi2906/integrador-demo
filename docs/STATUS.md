@@ -1,6 +1,6 @@
 # STATUS — Integrador Bling → ERP (demonstração)
 
-> Atualizado: 2026-09-15
+> Atualizado: 2026-12-16
 
 ## O que é
 
@@ -45,6 +45,7 @@ Este repo **não** é a implementação. O que existe sobre o assunto:
 
 ## Dev-log
 
+- 2026-12-16 — **Fonte dos valores: IBM Plex Sans no lugar da monoespaçada.** Leo, com o print de "R$ 5.560,24": "nunca usar essa fonte… coloque outra que é bonita mas que não confunda". A fonte mono (zero com ponto ou corte, que se confunde com 8) saiu; o token `--font-mono` — e o `font-mono` do Tailwind, onde há — passou a apontar para a IBM Plex Sans: zero limpo e dígitos de largura igual, coluna alinha sozinha. O link do Google Fonts troca a Mono pela Sans e, nos apps estáticos, o `?v=` do CSS do design system subiu para `20261215a`. Mesma troca em 32 repos; conferido no Lideranças local (token resolve, fonte carrega, três valores com a mesma largura). Efeito colateral: bloco de log/código que usava o token deixa de ser monoespaçado.
 - 2026-09-15 — **`docs/STATUS.md` e `CLAUDE.md` criados.** O repo não tinha índice nenhum, o que
   fazia dele o único do grupo invisível para quem chegasse pelo padrão de documentação. Nada de
   código foi alterado. Registrado também que é demonstração, porque a tela não deixa isso óbvio.
